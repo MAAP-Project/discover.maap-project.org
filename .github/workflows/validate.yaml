@@ -68,4 +68,4 @@ jobs:
           CLIENT_DOMAIN_NAME: "${{ vars.CLIENT_DOMAIN_NAME }}"
           STAC_API_URLS: ${{ vars.STAC_API_URLS }}
           WEB_ACL_ARN: ${{ vars.WEB_ACL_ARN }}
-        run: uv run npx cdk synth --all
+        run: uv run npm run synth
