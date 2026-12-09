@@ -53,6 +53,9 @@ jobs:
         working-directory: client_app
         run: yarn install --frozen-lockfile
 
+      - name: Run pre-commit checks
+        run: uv run pre-commit run --all-files
+
       - name: Validate CDK app still synthesizes
         env:
           AWS_REGION: us-west-2

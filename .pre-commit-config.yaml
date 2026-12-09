@@ -43,10 +43,10 @@ repos:
       - id: mypy
         additional_dependencies:
           - types-requests
-          - aws-cdk-lib==2.275.0 # sync-with-uv
+          - aws-cdk-lib==2.272.0 # sync-with-uv
           - constructs==10.8.1 # sync-with-uv
-          - pydantic==2.14.2 # sync-with-uv
-          - pydantic-settings==2.16.2 # sync-with-uv
+          - pydantic==2.13.5 # sync-with-uv
+          - pydantic-settings==2.15.0 # sync-with-uv
 
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
