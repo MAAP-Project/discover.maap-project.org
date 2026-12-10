@@ -1,7 +1,11 @@
 {
   "name": "federated-collection-discovery-deployment",
   "version": "0.1.0",
+  "scripts": {
+    "synth": "cdk synth --all",
+    "deploy": "cdk deploy --all --require-approval never --outputs-file cdk-output.json"
+  },
   "dependencies": {
-    "aws-cdk": "^2.1144.0"
+    "aws-cdk": "^2.1147.0"
   }
 }
